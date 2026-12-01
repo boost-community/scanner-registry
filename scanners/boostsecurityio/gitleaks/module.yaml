@@ -12,42 +12,38 @@ config:
 setup:
 - name: Download Gitleaks
   environment:
-    VERSION: 8.30.1
-    LINUX_X86_64_SHA: d9f45c50708544498785365e9167464113841af92c16914856af4d97b4e8c4a0
-    LINUX_ARM64_SHA: c7be55eb4cdb6d269c88f849f95cfeb3716fa893e588e173bacd75e14c17c932
-    MACOS_ARM64_SHA: 52bd256b02f4db728e72a22b2c6140a27728cd624281160b9e46cbcb01bc8810
+    # Gitleaks 8.30.1 bundled with boostsec-scanner-gitleaks-rules v1.0.0 (gitleaks.toml).
+    VERSION: 8.30.1-rules1.0.0
+    LINUX_X86_64_SHA: 456d10c239f1e2bea5b04b6aece3143fa9e91b3c97368260e163a566a6fcc1da
+    LINUX_ARM64_SHA: ce20e726db4ec7efed48252efed257c9a93e5340b6e6f38c8cffa6861b4fd73a
+    MACOS_ARM64_SHA: 8a68e333098ba48c206c907e88b47c6ede219d3fdd48f63edac5888d83f5fb54
   run: |
-    BINARY_URL="https://assets.build.boostsecurity.io/scanners/gitleaks/gitleaks-${VERSION}"
-    ARCH=$(uname -m)
+    ARCHIVE_URL="https://assets.build.boostsecurity.io/scanners/gitleaks/gitleaks-${VERSION}"
 
     case "$(uname -sm)" in
       "Linux x86_64")
-        BINARY_URL="${BINARY_URL}/linux/amd64/gitleaks.gz"
-        SHA="${LINUX_X86_64_SHA} gitleaks.gz"
+        ARCHIVE_URL="${ARCHIVE_URL}/linux/amd64/gitleaks.tar.gz"
+        SHA="${LINUX_X86_64_SHA} gitleaks.tar.gz"
         ;;
       "Linux aarch64")
-        BINARY_URL="${BINARY_URL}/linux/arm64/gitleaks.gz"
-        SHA="${LINUX_ARM64_SHA} gitleaks.gz"
+        ARCHIVE_URL="${ARCHIVE_URL}/linux/arm64/gitleaks.tar.gz"
+        SHA="${LINUX_ARM64_SHA} gitleaks.tar.gz"
         ;;
       "Darwin arm64")
-        BINARY_URL="${BINARY_URL}/darwin/arm64/gitleaks.gz"
-        SHA="${MACOS_ARM64_SHA} gitleaks.gz"
+        ARCHIVE_URL="${ARCHIVE_URL}/darwin/arm64/gitleaks.tar.gz"
+        SHA="${MACOS_ARM64_SHA} gitleaks.tar.gz"
         ;;
       *)
-        echo "Unsupported machine: ${OPTARG}"
+        echo "Unsupported machine: $(uname -sm)"
         exit 1
         ;;
     esac
 
-    curl -o gitleaks.gz -fsSL "${BINARY_URL}"
+    curl -o gitleaks.tar.gz -fsSL "${ARCHIVE_URL}"
     echo "${SHA}" | sha256sum --check
 
-    gunzip gitleaks.gz
-    chmod +x gitleaks
-    
-- name: Copy Boost Gitleaks Rules
-  run: |
-      cp $REGISTRY_MODULE_PATH/boost.toml $SETUP_PATH/
+    tar --no-same-owner -xzf gitleaks.tar.gz gitleaks gitleaks.toml
+    rm gitleaks.tar.gz
 
 steps:
   - scan:
@@ -56,7 +52,7 @@ steps:
         environment:
           GITLEAKS_CONFIG: ${GITLEAKS_CONFIG:-}
         run: |
-          [ -z "$GITLEAKS_CONFIG" ] && [ -z "$GITLEAKS_CONFIG_TOML" ] && [ ! -f ".gitleaks.toml" ] && cp $SETUP_PATH/boost.toml .gitleaks.toml || true
+          [ -z "$GITLEAKS_CONFIG" ] && [ -z "$GITLEAKS_CONFIG_TOML" ] && [ ! -f ".gitleaks.toml" ] && cp $SETUP_PATH/gitleaks.toml .gitleaks.toml || true
           $SETUP_PATH/gitleaks dir --no-banner --exit-code 0 --report-format sarif --report-path $SETUP_PATH/gitleaks-output.sarif -l error --max-decode-depth=2 .
           cat $SETUP_PATH/gitleaks-output.sarif
       post-processor:
