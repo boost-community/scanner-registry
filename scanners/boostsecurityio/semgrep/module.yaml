@@ -75,7 +75,7 @@ steps:
         run: |
           set +e
           OUT=$(mktemp)
-          $SETUP_PATH/opengrep scan --sarif --quiet --no-git-ignore . > "$OUT"
+          $SETUP_PATH/opengrep scan --sarif --quiet --no-git-ignore --taint-intrafile . > "$OUT"
           ec=$?
           cat "$OUT"
           # opengrep exits 2 when some rules fail to parse (reported as SARIF notifications)
