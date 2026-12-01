@@ -100,7 +100,8 @@ jobs:
             {
               "token": "${{ steps.bitbucket-token.outputs.token }}",
               "workspace": "boostsecurityio",
-              "repo_slug": "scan-test-runner-bitbucket-pipelines"
+              "repo_slug": "scan-test-runner-bitbucket-pipelines",
+              "branch": "bitbucket-runner-default-image"
             }
           # Target the pull request's code to read the new module.yaml
           # WARNING: This runs arbitrary code in pre-scan checks, it MUST be blocked by an environment to manually allow workflow to run.
