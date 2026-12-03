@@ -116,6 +116,26 @@ rules:
     - owasp-top-10
     recommended: true
 
+  adyen-api-key:
+    name: adyen-api-key
+    pretty_name: Exposed Secret - Adyen Payment API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Adyen Payment API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   age-secret-key:
     name: age-secret-key
     pretty_name: Exposed Secret - Age Secret Key
@@ -136,12 +156,52 @@ rules:
     - owasp-top-10
     recommended: true
 
+  aikido-api-token:
+    name: aikido-api-token
+    pretty_name: Exposed Secret - Aikido Security API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Aikido Security API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   airtable-api-key:
     name: airtable-api-key
     pretty_name: Exposed Secret - Airtable API Key
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Airtable API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  airtable-oauth-token:
+    name: airtable-oauth-token
+    pretty_name: Exposed Secret - Airtable OAuth Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Airtable OAuth Access Token)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -236,6 +296,46 @@ rules:
     - owasp-top-10
     recommended: true
 
+  alibaba-sts-access-key:
+    name: alibaba-sts-access-key
+    pretty_name: Exposed Secret - Alibaba Cloud STS Access Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Alibaba Cloud STS Access Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  amplitude-api-key:
+    name: amplitude-api-key
+    pretty_name: Exposed Secret - Amplitude Analytics API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Amplitude Analytics API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   anthropic-admin-api-key:
     name: anthropic-admin-api-key
     pretty_name: Exposed Secret - Anthropic Admin API Key
@@ -262,6 +362,26 @@ rules:
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information to an actor that is
       not explicitly authorized to have access to that information.
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  anyscale-api-key:
+    name: anyscale-api-key
+    pretty_name: Exposed Secret - Anyscale Serverless AI API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Anyscale Serverless AI API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
     categories:
     - ALL
     - stored-secrets
@@ -352,12 +472,52 @@ rules:
     - owasp-top-10
     recommended: true
 
+  assemblyai-api-key:
+    name: assemblyai-api-key
+    pretty_name: Exposed Secret - AssemblyAI Speech-to-Text API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (AssemblyAI Speech-to-Text API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   atlassian-api-token:
     name: atlassian-api-token
     pretty_name: Exposed Secret - Atlassian API Token
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Atlassian API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  auth0-client-secret:
+    name: auth0-client-secret
+    pretty_name: Exposed Secret - Auth0 Client Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Auth0 Client Secret)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -471,6 +631,206 @@ rules:
     - owasp-top-10
     recommended: true
 
+  azure-ai-services-key:
+    name: azure-ai-services-key
+    pretty_name: Exposed Secret - Azure AI Services Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Azure AI Services Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  azure-app-configuration-connection-string:
+    name: azure-app-configuration-connection-string
+    pretty_name: Exposed Secret - Azure App Configuration Connection String
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Azure App Configuration Connection String)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  azure-container-registry-password:
+    name: azure-container-registry-password
+    pretty_name: Exposed Secret - Azure Container Registry Password
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Azure Container Registry Password)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  azure-devops-pat:
+    name: azure-devops-pat
+    pretty_name: Exposed Secret - Azure DevOps Personal Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Azure DevOps Personal Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  azure-openai-api-key:
+    name: azure-openai-api-key
+    pretty_name: Exposed Secret - Azure OpenAI Service API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Azure OpenAI Service API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  azure-sas-token:
+    name: azure-sas-token
+    pretty_name: Exposed Secret - Azure Shared Access Signature Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Azure Shared Access Signature Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  azure-servicebus-connection-string:
+    name: azure-servicebus-connection-string
+    pretty_name: Exposed Secret - Azure Service Bus Connection String
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Azure Service Bus Connection String)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  azure-storage-account-key:
+    name: azure-storage-account-key
+    pretty_name: Exposed Secret - Azure Storage Account Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Azure Storage Account Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  baseten-api-key:
+    name: baseten-api-key
+    pretty_name: Exposed Secret - Baseten ML Deployment API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Baseten ML Deployment API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  basic-auth-header:
+    name: basic-auth-header
+    pretty_name: Exposed Secret - Basic Authentication Header
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Basic Authentication Header)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   beamer-api-token:
     name: beamer-api-token
     pretty_name: Exposed Secret - Beamer API Token
@@ -531,6 +891,46 @@ rules:
     - owasp-top-10
     recommended: true
 
+  bitbucket-datacenter-token:
+    name: bitbucket-datacenter-token
+    pretty_name: Exposed Secret - Bitbucket Data Center Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Bitbucket Data Center Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  bitrise-access-token:
+    name: bitrise-access-token
+    pretty_name: Exposed Secret - Bitrise CI Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Bitrise CI Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   bittrex-access-key:
     name: bittrex-access-key
     pretty_name: Exposed Secret - Bittrex Access Key
@@ -571,6 +971,186 @@ rules:
     - owasp-top-10
     recommended: true
 
+  bitwarden-client-secret:
+    name: bitwarden-client-secret
+    pretty_name: Exposed Secret - Bitwarden Client Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Bitwarden Client Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  box-api-access-token:
+    name: box-api-access-token
+    pretty_name: Exposed Secret - Box Cloud Storage API Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Box Cloud Storage API Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  braintree-access-token:
+    name: braintree-access-token
+    pretty_name: Exposed Secret - Braintree Gateway Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Braintree Gateway Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  buildkite-api-token:
+    name: buildkite-api-token
+    pretty_name: Exposed Secret - Buildkite API Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Buildkite API Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  canva-client-secret:
+    name: canva-client-secret
+    pretty_name: Exposed Secret - Canva OAuth Client Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Canva OAuth Client Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  cerebras-api-key:
+    name: cerebras-api-key
+    pretty_name: Exposed Secret - Cerebras AI API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Cerebras AI API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  checkout-secret-key:
+    name: checkout-secret-key
+    pretty_name: Exposed Secret - Checkout.com Secret Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Checkout.com Secret Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  circleci-personal-token:
+    name: circleci-personal-token
+    pretty_name: Exposed Secret - CircleCI Personal API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (CircleCI Personal API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  circleci-project-token:
+    name: circleci-project-token
+    pretty_name: Exposed Secret - CircleCI Project API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (CircleCI Project API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   cisco-meraki-api-key:
     name: cisco-meraki-api-key
     pretty_name: Exposed Secret - Cisco Meraki API Key
@@ -578,6 +1158,26 @@ rules:
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information to an actor that is
       not explicitly authorized to have access to that information.
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  civo-api-key:
+    name: civo-api-key
+    pretty_name: Exposed Secret - Civo Cloud API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Civo Cloud API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
     categories:
     - ALL
     - stored-secrets
@@ -615,6 +1215,26 @@ rules:
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Clojars API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  cloudant-credentials:
+    name: cloudant-credentials
+    pretty_name: Exposed Secret - Cloudant Database Credentials
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Cloudant Database Credentials)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -689,6 +1309,126 @@ rules:
     - owasp-top-10
     recommended: true
 
+  cloudinary-api-secret:
+    name: cloudinary-api-secret
+    pretty_name: Exposed Secret - Cloudinary API Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Cloudinary API Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  cloudinary-url:
+    name: cloudinary-url
+    pretty_name: Exposed Secret - Cloudinary URL with embedded API secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Cloudinary URL with embedded API secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  cloudsmith-api-key:
+    name: cloudsmith-api-key
+    pretty_name: Exposed Secret - Cloudsmith Package Hosting API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Cloudsmith Package Hosting API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  cloudways-api-key:
+    name: cloudways-api-key
+    pretty_name: Exposed Secret - Cloudways Managed Hosting API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Cloudways Managed Hosting API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  cockroachdb-api-key:
+    name: cockroachdb-api-key
+    pretty_name: Exposed Secret - CockroachDB Cloud API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (CockroachDB Cloud API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  codecatalyst-token:
+    name: codecatalyst-token
+    pretty_name: Exposed Secret - AWS CodeCatalyst Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (AWS CodeCatalyst Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   codecov-access-token:
     name: codecov-access-token
     pretty_name: Exposed Secret - Codecov Access Token
@@ -748,6 +1488,26 @@ rules:
     - owasp-top-10
     recommended: true
 
+  comet-ml-api-key:
+    name: comet-ml-api-key
+    pretty_name: Exposed Secret - Comet ML Experiment Tracking API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Comet ML Experiment Tracking API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   confluent-access-token:
     name: confluent-access-token
     pretty_name: Exposed Secret - Confluent Access Token
@@ -788,12 +1548,72 @@ rules:
     - owasp-top-10
     recommended: true
 
+  contabo-api-key:
+    name: contabo-api-key
+    pretty_name: Exposed Secret - Contabo Cloud API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Contabo Cloud API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   contentful-delivery-api-token:
     name: contentful-delivery-api-token
     pretty_name: Exposed Secret - Contentful Delivery API Token
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Contentful Delivery API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  couchbase-capella-api-key:
+    name: couchbase-capella-api-key
+    pretty_name: Exposed Secret - Couchbase Capella API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Couchbase Capella API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  crates-io-api-key:
+    name: crates-io-api-key
+    pretty_name: Exposed Secret - Crates.io Rust Registry API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Crates.io Rust Registry API Key)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -872,6 +1692,106 @@ rules:
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Datadog Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  datadog-api-key:
+    name: datadog-api-key
+    pretty_name: Exposed Secret - Datadog API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Datadog API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  datadog-application-key:
+    name: datadog-application-key
+    pretty_name: Exposed Secret - Datadog Application Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Datadog Application Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  datastax-astra-token:
+    name: datastax-astra-token
+    pretty_name: Exposed Secret - DataStax Astra DB Application Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (DataStax Astra DB Application Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  deepgram-api-key:
+    name: deepgram-api-key
+    pretty_name: Exposed Secret - Deepgram Speech Recognition API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Deepgram Speech Recognition API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  deepseek-api-key:
+    name: deepseek-api-key
+    pretty_name: Exposed Secret - DeepSeek AI API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (DeepSeek AI API Key)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -1026,6 +1946,126 @@ rules:
     - owasp-top-10
     recommended: true
 
+  docker-swarm-join-token:
+    name: docker-swarm-join-token
+    pretty_name: Exposed Secret - Docker Swarm Join Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Docker Swarm Join Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  docker-swarm-unlock-key:
+    name: docker-swarm-unlock-key
+    pretty_name: Exposed Secret - Docker Swarm Unlock Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Docker Swarm Unlock Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  dockerconfig-secret:
+    name: dockerconfig-secret
+    pretty_name: Exposed Secret - Docker Config JSON Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Docker Config JSON Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  dockerhub-access-token:
+    name: dockerhub-access-token
+    pretty_name: Exposed Secret - Docker Hub Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Docker Hub Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  docusign-api-secret:
+    name: docusign-api-secret
+    pretty_name: Exposed Secret - DocuSign API Account Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (DocuSign API Account Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  docusign-integration-key:
+    name: docusign-integration-key
+    pretty_name: Exposed Secret - DocuSign Integration Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (DocuSign Integration Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   doppler-api-token:
     name: doppler-api-token
     pretty_name: Exposed Secret - Doppler API Token
@@ -1146,6 +2186,26 @@ rules:
     - owasp-top-10
     recommended: true
 
+  dynamics365-client-secret:
+    name: dynamics365-client-secret
+    pretty_name: Exposed Secret - Microsoft Dynamics 365 Client Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Microsoft Dynamics 365 Client Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   dynatrace-api-token:
     name: dynatrace-api-token
     pretty_name: Exposed Secret - Dynatrace API Token
@@ -1206,12 +2266,112 @@ rules:
     - owasp-top-10
     recommended: true
 
+  ebay-client-secret:
+    name: ebay-client-secret
+    pretty_name: Exposed Secret - eBay API Client Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (eBay API Client Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  elastic-cloud-api-key:
+    name: elastic-cloud-api-key
+    pretty_name: Exposed Secret - Elastic Cloud API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Elastic Cloud API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  elevenlabs-api-key:
+    name: elevenlabs-api-key
+    pretty_name: Exposed Secret - ElevenLabs Text-to-Speech API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (ElevenLabs Text-to-Speech API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  endorlabs-api-secret:
+    name: endorlabs-api-secret
+    pretty_name: Exposed Secret - Endor Labs SCA API Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Endor Labs SCA API Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   etsy-access-token:
     name: etsy-access-token
     pretty_name: Exposed Secret - Etsy Access Token
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Etsy Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  exoscale-api-secret:
+    name: exoscale-api-secret
+    pretty_name: Exposed Secret - Exoscale API Key or Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Exoscale API Key or Secret)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -1286,12 +2446,52 @@ rules:
     - owasp-top-10
     recommended: true
 
+  fal-api-key:
+    name: fal-api-key
+    pretty_name: Exposed Secret - Fal.ai Serverless AI API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Fal.ai Serverless AI API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   fastly-api-token:
     name: fastly-api-token
     pretty_name: Exposed Secret - Fastly API Token
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Fastly API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  figma-personal-access-token:
+    name: figma-personal-access-token
+    pretty_name: Exposed Secret - Figma Personal Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Figma Personal Access Token)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -1352,6 +2552,26 @@ rules:
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Finnhub Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  fireworks-ai-api-key:
+    name: fireworks-ai-api-key
+    pretty_name: Exposed Secret - Fireworks AI API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Fireworks AI API Key)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -1524,6 +2744,46 @@ rules:
     - owasp-top-10
     recommended: true
 
+  freshdesk-api-key:
+    name: freshdesk-api-key
+    pretty_name: Exposed Secret - Freshdesk API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Freshdesk API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  fullstory-api-key:
+    name: fullstory-api-key
+    pretty_name: Exposed Secret - FullStory Analytics API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (FullStory Analytics API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   gcp-api-key:
     name: gcp-api-key
     pretty_name: Exposed Secret - GCP API Key
@@ -1544,12 +2804,92 @@ rules:
     - owasp-top-10
     recommended: true
 
+  gcp-service-account-json:
+    name: gcp-service-account-json
+    pretty_name: Exposed Secret - GCP Service Account JSON Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (GCP Service Account JSON Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   generic-api-key:
     name: generic-api-key
     pretty_name: Exposed Secret - Generic API Key
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Generic API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  generic-credential-uri:
+    name: generic-credential-uri
+    pretty_name: Exposed Secret - Generic Credential URI
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Password embedded in a connection URI)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  generic-password-assignment:
+    name: generic-password-assignment
+    pretty_name: Exposed Secret - Generic Password Assignment
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Hardcoded password assignment)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  gitea-access-token:
+    name: gitea-access-token
+    pretty_name: Exposed Secret - Gitea Git Hosting Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Gitea Git Hosting Access Token)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -2052,6 +3392,46 @@ rules:
     - owasp-top-10
     recommended: true
 
+  groq-api-key:
+    name: groq-api-key
+    pretty_name: Exposed Secret - Groq AI API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Groq AI API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  gumroad-access-token:
+    name: gumroad-access-token
+    pretty_name: Exposed Secret - Gumroad Creator Commerce Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Gumroad Creator Commerce Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   harness-api-key:
     name: harness-api-key
     pretty_name: Exposed Secret - Harness API Key
@@ -2151,12 +3531,72 @@ rules:
     - owasp-top-10
     recommended: true
 
+  hetzner-api-token:
+    name: hetzner-api-token
+    pretty_name: Exposed Secret - Hetzner Cloud API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Hetzner Cloud API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  honeycomb-api-key:
+    name: honeycomb-api-key
+    pretty_name: Exposed Secret - Honeycomb Observability API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Honeycomb Observability API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   hubspot-api-key:
     name: hubspot-api-key
     pretty_name: Exposed Secret - HubSpot API Key
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (HubSpot API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  hubspot-private-app-token:
+    name: hubspot-private-app-token
+    pretty_name: Exposed Secret - HubSpot Private App Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (HubSpot Private App Access Token)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -2197,6 +3637,46 @@ rules:
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Hugging Face Organization API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  ibm-cloud-iam-key:
+    name: ibm-cloud-iam-key
+    pretty_name: Exposed Secret - IBM Cloud IAM API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (IBM Cloud IAM API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  influxdb-api-token:
+    name: influxdb-api-token
+    pretty_name: Exposed Secret - InfluxDB API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (InfluxDB API Token)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -2311,6 +3791,26 @@ rules:
     - owasp-top-10
     recommended: true
 
+  jumpcloud-api-key:
+    name: jumpcloud-api-key
+    pretty_name: Exposed Secret - JumpCloud Directory API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (JumpCloud Directory API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   jwt:
     name: jwt
     pretty_name: Exposed Secret - JWT Token
@@ -2337,6 +3837,46 @@ rules:
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (JWT Base64 Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  kamatera-api-key:
+    name: kamatera-api-key
+    pretty_name: Exposed Secret - Kamatera Cloud API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Kamatera Cloud API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  klaviyo-api-key:
+    name: klaviyo-api-key
+    pretty_name: Exposed Secret - Klaviyo Marketing Private API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Klaviyo Marketing Private API Key)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -2416,6 +3956,66 @@ rules:
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (KuCoin Secret Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  langchain-langsmith-api-key:
+    name: langchain-langsmith-api-key
+    pretty_name: Exposed Secret - LangSmith API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (LangSmith API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  langfuse-secret-key:
+    name: langfuse-secret-key
+    pretty_name: Exposed Secret - Langfuse LLM Observability Secret Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Langfuse LLM Observability Secret Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  lark-app-secret:
+    name: lark-app-secret
+    pretty_name: Exposed Secret - Lark/Feishu App Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Lark/Feishu App Secret)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -2530,6 +4130,46 @@ rules:
     - owasp-top-10
     recommended: true
 
+  linode-api-token:
+    name: linode-api-token
+    pretty_name: Exposed Secret - Linode Cloud API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Linode Cloud API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  llama-cloud-api-key:
+    name: llama-cloud-api-key
+    pretty_name: Exposed Secret - LlamaIndex Cloud API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (LlamaIndex Cloud API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   lob-api-key:
     name: lob-api-key
     pretty_name: Exposed Secret - Lob API Key
@@ -2616,6 +4256,26 @@ rules:
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Mailchimp API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  mailersend-api-token:
+    name: mailersend-api-token
+    pretty_name: Exposed Secret - MailerSend API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (MailerSend API Token)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -2730,6 +4390,46 @@ rules:
     - owasp-top-10
     recommended: true
 
+  maven-settings-passphrase:
+    name: maven-settings-passphrase
+    pretty_name: Exposed Secret - Maven settings.xml Passphrase
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Maven settings.xml Passphrase)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  maven-settings-password:
+    name: maven-settings-password
+    pretty_name: Exposed Secret - Maven settings.xml Password
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Maven settings.xml Password)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   maxmind-license-key:
     name: maxmind-license-key
     pretty_name: Exposed Secret - MaxMind License Key
@@ -2737,6 +4437,26 @@ rules:
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information to an actor that is
       not explicitly authorized to have access to that information.
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  mercury-api-token:
+    name: mercury-api-token
+    pretty_name: Exposed Secret - Mercury Banking API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Mercury Banking API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
     categories:
     - ALL
     - stored-secrets
@@ -2809,12 +4529,212 @@ rules:
     - owasp-top-10
     recommended: true
 
+  midtrans-server-key:
+    name: midtrans-server-key
+    pretty_name: Exposed Secret - Midtrans Payment Server Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Midtrans Payment Server Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  miro-access-token:
+    name: miro-access-token
+    pretty_name: Exposed Secret - Miro Collaboration Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Miro Collaboration Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  mistral-api-key:
+    name: mistral-api-key
+    pretty_name: Exposed Secret - Mistral AI API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Mistral AI API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  modal-api-key:
+    name: modal-api-key
+    pretty_name: Exposed Secret - Modal Serverless AI Token Secret (token id and secret pair)
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Modal Serverless AI Token Secret (token id and secret pair))
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  mongodb-atlas-api-key:
+    name: mongodb-atlas-api-key
+    pretty_name: Exposed Secret - MongoDB Atlas API Private Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (MongoDB Atlas API Private Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  mongodb-connection-string:
+    name: mongodb-connection-string
+    pretty_name: Exposed Secret - MongoDB Connection String with Credentials
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (MongoDB Connection String with Credentials)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  mux-token-secret:
+    name: mux-token-secret
+    pretty_name: Exposed Secret - Mux Video API Token Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Mux Video API Token Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  neon-api-key:
+    name: neon-api-key
+    pretty_name: Exposed Secret - Neon Postgres API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Neon Postgres API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   netlify-access-token:
     name: netlify-access-token
     pretty_name: Exposed Secret - Netlify Access Token
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Netlify Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  netsuite-consumer-secret:
+    name: netsuite-consumer-secret
+    pretty_name: Exposed Secret - NetSuite SuiteTalk API Consumer Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (NetSuite SuiteTalk API Consumer Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  netsuite-token-secret:
+    name: netsuite-token-secret
+    pretty_name: Exposed Secret - NetSuite Token-Based Authentication Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (NetSuite Token-Based Authentication Secret)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -2909,6 +4829,26 @@ rules:
     - owasp-top-10
     recommended: true
 
+  ngrok-authtoken:
+    name: ngrok-authtoken
+    pretty_name: Exposed Secret - ngrok Tunneling Authtoken or API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (ngrok Tunneling Authtoken or API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   notion-api-token:
     name: notion-api-token
     pretty_name: Exposed Secret - Notion API Token
@@ -2955,6 +4895,26 @@ rules:
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information to an actor that is
       not explicitly authorized to have access to that information.
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  nvidia-api-key:
+    name: nvidia-api-key
+    pretty_name: Exposed Secret - NVIDIA AI API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (NVIDIA AI API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
     categories:
     - ALL
     - stored-secrets
@@ -3026,12 +4986,72 @@ rules:
     - owasp-top-10
     recommended: true
 
+  ollama-api-key:
+    name: ollama-api-key
+    pretty_name: Exposed Secret - Ollama Local LLM API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Ollama Local LLM API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  onfido-api-token:
+    name: onfido-api-token
+    pretty_name: Exposed Secret - Onfido Identity Verification API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Onfido Identity Verification API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   openai-api-key:
     name: openai-api-key
     pretty_name: Exposed Secret - OpenAI API Key
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (OpenAI API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  openrouter-api-key:
+    name: openrouter-api-key
+    pretty_name: Exposed Secret - OpenRouter Unified AI API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (OpenRouter Unified AI API Key)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -3065,6 +5085,146 @@ rules:
     - owasp-top-10
     recommended: true
 
+  opsgenie-api-key:
+    name: opsgenie-api-key
+    pretty_name: Exposed Secret - OpsGenie Alerting API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (OpsGenie Alerting API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  oracle-erp-api-key:
+    name: oracle-erp-api-key
+    pretty_name: Exposed Secret - Oracle ERP Cloud API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Oracle ERP Cloud API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  ovh-application-key:
+    name: ovh-application-key
+    pretty_name: Exposed Secret - OVH Application Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (OVH Application Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  paddle-api-key:
+    name: paddle-api-key
+    pretty_name: Exposed Secret - Paddle Classic Vendor Auth Code
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Paddle Classic Vendor Auth Code)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  paddle-billing-api-key:
+    name: paddle-billing-api-key
+    pretty_name: Exposed Secret - Paddle Billing API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Paddle Billing API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  pagerduty-api-key:
+    name: pagerduty-api-key
+    pretty_name: Exposed Secret - PagerDuty API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (PagerDuty API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  paypal-client-secret:
+    name: paypal-client-secret
+    pretty_name: Exposed Secret - PayPal OAuth Client Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (PayPal OAuth Client Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   perplexity-api-key:
     name: perplexity-api-key
     pretty_name: Exposed Secret - Perplexity API Key
@@ -3072,6 +5232,26 @@ rules:
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information to an actor that is
       not explicitly authorized to have access to that information.
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  pinterest-access-token:
+    name: pinterest-access-token
+    pretty_name: Exposed Secret - Pinterest API Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Pinterest API Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
     categories:
     - ALL
     - stored-secrets
@@ -3223,12 +5403,92 @@ rules:
     - owasp-top-10
     recommended: true
 
+  plivo-auth-token:
+    name: plivo-auth-token
+    pretty_name: Exposed Secret - Plivo Communications Auth Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Plivo Communications Auth Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  posthog-personal-api-key:
+    name: posthog-personal-api-key
+    pretty_name: Exposed Secret - PostHog Personal API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (PostHog Personal API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  posthog-project-api-key:
+    name: posthog-project-api-key
+    pretty_name: Exposed Secret - PostHog Project API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (PostHog Project API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   postman-api-token:
     name: postman-api-token
     pretty_name: Exposed Secret - Postman API Token
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Postman API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  postmark-api-token:
+    name: postmark-api-token
+    pretty_name: Exposed Secret - Postmark Email API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Postmark Email API Token)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -3269,6 +5529,26 @@ rules:
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Private Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  private-packagist-token:
+    name: private-packagist-token
+    pretty_name: Exposed Secret - Private Packagist PHP Registry Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Private Packagist PHP Registry Token)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -3342,12 +5622,72 @@ rules:
     - owasp-top-10
     recommended: true
 
+  quickbooks-client-secret:
+    name: quickbooks-client-secret
+    pretty_name: Exposed Secret - QuickBooks Online OAuth Client Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (QuickBooks Online OAuth Client Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   rapidapi-access-token:
     name: rapidapi-access-token
     pretty_name: Exposed Secret - Rapid API Access Token
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Rapid API Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  razorpay-key-id:
+    name: razorpay-key-id
+    pretty_name: Exposed Secret - Razorpay Key ID
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Razorpay Key ID)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  razorpay-key-secret:
+    name: razorpay-key-secret
+    pretty_name: Exposed Secret - Razorpay Key Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Razorpay Key Secret)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -3382,6 +5722,66 @@ rules:
     - owasp-top-10
     recommended: true
 
+  render-api-key:
+    name: render-api-key
+    pretty_name: Exposed Secret - Render Deployment API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Render Deployment API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  replicate-api-token:
+    name: replicate-api-token
+    pretty_name: Exposed Secret - Replicate ML Platform API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Replicate ML Platform API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  resend-api-key:
+    name: resend-api-key
+    pretty_name: Exposed Secret - Resend Email API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Resend Email API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   rubygems-api-token:
     name: rubygems-api-token
     pretty_name: Exposed Secret - RubyGems API Token
@@ -3402,12 +5802,172 @@ rules:
     - owasp-top-10
     recommended: true
 
+  runpod-api-key:
+    name: runpod-api-key
+    pretty_name: Exposed Secret - RunPod GPU Cloud API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (RunPod GPU Cloud API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  salesforce-access-token:
+    name: salesforce-access-token
+    pretty_name: Exposed Secret - Salesforce Access Token (session ID)
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Salesforce Access Token (session ID))
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  salesforce-connected-app-secret:
+    name: salesforce-connected-app-secret
+    pretty_name: Exposed Secret - Salesforce Connected App Client Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Salesforce Connected App Client Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  salesforce-refresh-token:
+    name: salesforce-refresh-token
+    pretty_name: Exposed Secret - Salesforce OAuth Refresh Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Salesforce OAuth Refresh Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  sap-api-key:
+    name: sap-api-key
+    pretty_name: Exposed Secret - SAP API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (SAP API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  sap-client-secret:
+    name: sap-client-secret
+    pretty_name: Exposed Secret - SAP Client Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (SAP Client Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   scalingo-api-token:
     name: scalingo-api-token
     pretty_name: Exposed Secret - Scalingo API Token
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Scalingo API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  scalr-api-token:
+    name: scalr-api-token
+    pretty_name: Exposed Secret - Scalr Terraform Automation API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Scalr Terraform Automation API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  segment-write-key:
+    name: segment-write-key
+    pretty_name: Exposed Secret - Segment CDP Write Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Segment CDP Write Key)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -3548,6 +6108,46 @@ rules:
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information to an actor that is
       not explicitly authorized to have access to that information.
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  servicenow-api-credentials:
+    name: servicenow-api-credentials
+    pretty_name: Exposed Secret - ServiceNow API Credentials
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (ServiceNow API Credentials)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  servicenow-oauth-token:
+    name: servicenow-oauth-token
+    pretty_name: Exposed Secret - ServiceNow OAuth Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (ServiceNow OAuth Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
     categories:
     - ALL
     - stored-secrets
@@ -3937,6 +6537,26 @@ rules:
     - owasp-top-10
     recommended: true
 
+  snowflake-jwt-token:
+    name: snowflake-jwt-token
+    pretty_name: Exposed Secret - Snowflake Programmatic Access Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Snowflake Programmatic Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   snyk-api-token:
     name: snyk-api-token
     pretty_name: Exposed Secret - Snyk API Token
@@ -4015,12 +6635,52 @@ rules:
     - owasp-top-10
     recommended: true
 
+  square-application-secret:
+    name: square-application-secret
+    pretty_name: Exposed Secret - Square Application Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Square Application Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   squarespace-access-token:
     name: squarespace-access-token
     pretty_name: Exposed Secret - Squarespace Access Token
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Squarespace Access Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  stability-ai-api-key:
+    name: stability-ai-api-key
+    pretty_name: Exposed Secret - Stability AI API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Stability AI API Key)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -4095,12 +6755,152 @@ rules:
     - owasp-top-10
     recommended: true
 
+  supabase-secret-key:
+    name: supabase-secret-key
+    pretty_name: Exposed Secret - Supabase Project Secret API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Supabase Project Secret API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  symfony-default-secret:
+    name: symfony-default-secret
+    pretty_name: Exposed Secret - Symfony Framework Default Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Symfony Framework Default Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  tableau-access-token:
+    name: tableau-access-token
+    pretty_name: Exposed Secret - Tableau Personal Access Token Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Tableau Personal Access Token Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  tailscale-api-key:
+    name: tailscale-api-key
+    pretty_name: Exposed Secret - Tailscale API or Auth Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Tailscale API or Auth Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   telegram-bot-api-token:
     name: telegram-bot-api-token
     pretty_name: Exposed Secret - Telegram API Token
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Telegram Bot API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  telnyx-api-key:
+    name: telnyx-api-key
+    pretty_name: Exposed Secret - Telnyx Communications API Key (v2)
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Telnyx Communications API Key (v2))
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  temporal-cloud-api-key:
+    name: temporal-cloud-api-key
+    pretty_name: Exposed Secret - Temporal Cloud API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Temporal Cloud API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  togetherai-api-key:
+    name: togetherai-api-key
+    pretty_name: Exposed Secret - Together.ai Inference API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Together.ai Inference API Key)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -4295,6 +7095,46 @@ rules:
     - owasp-top-10
     recommended: true
 
+  upcloud-api-password:
+    name: upcloud-api-password
+    pretty_name: Exposed Secret - UpCloud API Password
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (UpCloud API Password)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  upstash-redis-token:
+    name: upstash-redis-token
+    pretty_name: Exposed Secret - Upstash Redis REST Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Upstash Redis REST Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
   vault-batch-token:
     name: vault-batch-token
     pretty_name: Exposed Secret - Vault Batch Token
@@ -4321,6 +7161,246 @@ rules:
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Vault Service Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  vercel-access-token:
+    name: vercel-access-token
+    pretty_name: Exposed Secret - Vercel Access Token (Bearer)
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Vercel Access Token (Bearer))
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  vercel-api-token:
+    name: vercel-api-token
+    pretty_name: Exposed Secret - Vercel API Token
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Vercel API Token)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  virustotal-api-key:
+    name: virustotal-api-key
+    pretty_name: Exposed Secret - VirusTotal Threat Intelligence API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (VirusTotal Threat Intelligence API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  voyageai-api-key:
+    name: voyageai-api-key
+    pretty_name: Exposed Secret - Voyage AI Embeddings API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Voyage AI Embeddings API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  vultr-api-key:
+    name: vultr-api-key
+    pretty_name: Exposed Secret - Vultr API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Vultr API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  weights-biases-api-key:
+    name: weights-biases-api-key
+    pretty_name: Exposed Secret - Weights & Biases ML Tracking API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Weights & Biases ML Tracking API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  wiz-client-secret:
+    name: wiz-client-secret
+    pretty_name: Exposed Secret - Wiz Security Client Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Wiz Security Client Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  woocommerce-consumer-secret:
+    name: woocommerce-consumer-secret
+    pretty_name: Exposed Secret - WooCommerce API Consumer Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (WooCommerce API Consumer Secret)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  workday-api-key:
+    name: workday-api-key
+    pretty_name: Exposed Secret - Workday API Integration Credentials
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Workday API Integration Credentials)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  xai-api-key:
+    name: xai-api-key
+    pretty_name: Exposed Secret - xAI (Grok) API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (xAI (Grok) API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  xendit-api-key:
+    name: xendit-api-key
+    pretty_name: Exposed Secret - Xendit Payment API Key
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Xendit Payment API Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  xero-client-secret:
+    name: xero-client-secret
+    pretty_name: Exposed Secret - Xero OAuth Client Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Xero OAuth Client Secret)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
@@ -4401,6 +7481,26 @@ rules:
     group: stored-secrets
     ref: https://cwe.mitre.org/data/definitions/200.html
     description: The repository exposes sensitive information (Zendesk Secret Key)
+      to an actor that is not explicitly authorized to have access to that information.
+
+    categories:
+    - ALL
+    - stored-secrets
+    - cwe-top-25
+    - boost-baseline
+    - boost-hardened
+    - cwe-200
+    - cwe-798
+    - cwe-522
+    - owasp-top-10
+    recommended: true
+
+  zoho-client-secret:
+    name: zoho-client-secret
+    pretty_name: Exposed Secret - Zoho OAuth Client Secret
+    group: stored-secrets
+    ref: https://cwe.mitre.org/data/definitions/200.html
+    description: The repository exposes sensitive information (Zoho OAuth Client Secret)
       to an actor that is not explicitly authorized to have access to that information.
 
     categories:
