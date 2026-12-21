@@ -87,5 +87,5 @@ steps:
       format: sarif
       post-processor:
         docker:
-          image: ghcr.io/boostsecurityio/scanner-publishing/boost-scanner-semgrep:f27f250@sha256:1cee73b0942622296d82fcf2a85bb1e519b36fac83edb79a887d5d56dd454724
+          image: public.ecr.aws/boostsecurityio/boost-scanner-semgrep:cef6375@sha256:4d225c6d46268caacb3163586af59b6c01a334591c5e234cf854c67362e75146
           command: process
