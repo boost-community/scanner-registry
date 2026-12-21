@@ -131,7 +131,7 @@ steps:
       format: cyclonedx
       post-processor:
         docker:
-          image: public.ecr.aws/boostsecurityio/boost-scanner-trivy-sbom:385532b@sha256:b56ef7f688074c8b6e8c2996f6626a641973f2b7bb1ff70143474db9cc900d7f
+          image: public.ecr.aws/boostsecurityio/boost-scanner-trivy-sbom:8f2c315@sha256:757a089b32fc8b0ffac15ac9b5101cba469cdc200a1381ea4281897f0ff3337b
           command: process
           # not /app: srcdir is bind-mounted at workdir and the image lives under /app
           workdir: /scan
@@ -141,7 +141,7 @@ steps:
 enrichment:
   enable_on_diff_scan: false
   docker:
-    image: public.ecr.aws/boostsecurityio/boost-scanner-trivy-sbom:385532b@sha256:b56ef7f688074c8b6e8c2996f6626a641973f2b7bb1ff70143474db9cc900d7f
+    image: public.ecr.aws/boostsecurityio/boost-scanner-trivy-sbom:8f2c315@sha256:757a089b32fc8b0ffac15ac9b5101cba469cdc200a1381ea4281897f0ff3337b
     command: reachability
     # not /app: srcdir is bind-mounted at workdir and the image lives under /app
     workdir: /scan
