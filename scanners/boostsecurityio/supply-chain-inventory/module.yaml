@@ -16,7 +16,7 @@ steps:
       format: supply_chain_inventory
       command:
         docker:
-          image: ghcr.io/boostsecurityio/scanner-publishing/boost-scanner-composition:028363c@sha256:b83e2a8d516c15134db261080fb0e61ed9d7c3e14a9fe5e0b21ec9fc64347536
+          image: public.ecr.aws/boostsecurityio/boost-scanner-composition:95e9f31@sha256:ce2b94be69233742cc3d55b80298c98e4e744189e0daf6ca5733d8691e45249a
           command: inventory
           workdir: /src
           environment:
