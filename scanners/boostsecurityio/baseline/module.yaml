@@ -41,7 +41,7 @@ steps:
     - scan:
         command:
           docker:
-            image: ghcr.io/boostsecurityio/scanner-publishing/boost-scanner-native:8f8a409@sha256:7254ed0df115e4fb5bbf362db17bd87b6c28d7ee8a815f73645bfec217676aa6
+            image: public.ecr.aws/boostsecurityio/boost-scanner-native:7a51026@sha256:b6119f35afe1ec3d5da41ccd387f2755d6b8fc70f596fa1cabf2542bb751bf86
             command: scanner scan
             workdir: /src
           name: scanner
