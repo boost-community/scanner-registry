@@ -67,7 +67,7 @@ steps:
       format: sarif
       post-processor:
         docker:
-          image: public.ecr.aws/boostsecurityio/boost-scanner-trivy:0269f97@sha256:9b9f2900aef1adfe2cf54a8a0ecc912bdb24c23c94970430b636f92075af586c
+          image: public.ecr.aws/boostsecurityio/boost-scanner-trivy:586c6fe@sha256:32a2c91e663f44d81bfae2f21c832ab17942661d7f8e4db16839292578361bba
           command: process
           workdir: /code
           environment:

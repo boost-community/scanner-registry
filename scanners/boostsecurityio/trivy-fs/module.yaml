@@ -126,7 +126,7 @@ steps:
       format: sarif
       post-processor:
         docker:
-          image: public.ecr.aws/boostsecurityio/boost-scanner-trivy:dfef1e1@sha256:171cfb172f386e60ed3c49eb563a18dd0681191aba46ce18407889f38de98c34
+          image: public.ecr.aws/boostsecurityio/boost-scanner-trivy:586c6fe@sha256:32a2c91e663f44d81bfae2f21c832ab17942661d7f8e4db16839292578361bba
           command: process
           environment:
             PYTHONIOENCODING: utf-8
