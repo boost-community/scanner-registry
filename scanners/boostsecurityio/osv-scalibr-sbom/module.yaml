@@ -105,7 +105,7 @@ steps:
       format: cyclonedx
       post-processor:
         docker:
-          image: public.ecr.aws/boostsecurityio/boost-scanner-osv-scalibr-sbom:78da93e@sha256:3070c5bafcc69ac16bda9bc690a30631201777c546db38c51545f4ff34f1259f
+          image: public.ecr.aws/boostsecurityio/boost-scanner-osv-scalibr-sbom:1e236e1@sha256:9f57ab79ba491665a3557deb88ed11321520a43f32e2c1852d940ad7546276ca
           command: process
           environment:
             PYTHONIOENCODING: utf-8
