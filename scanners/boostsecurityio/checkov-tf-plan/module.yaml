@@ -14,13 +14,13 @@ steps:
   - scan:
       command:
         docker:
-          image: public.ecr.aws/boostsecurityio/checkov:388e194@sha256:237833f0cff6e0ae2e89cb1331d43c173f12770736f55c4ad19aa99bef98fa12
+          image: public.ecr.aws/boostsecurityio/checkov:2450239@sha256:13d0fd93ba041a83dab3cbdc162ea48e76348db4698d44cd634f0a29dcae7729
           command: --file ./boost.tfplan.json --output json --soft-fail --compact --skip-download --framework terraform_plan
           workdir: /src
       format: sarif
       post-processor:
         docker:
-          image: public.ecr.aws/boostsecurityio/boost-scanner-checkov:be10260@sha256:7487b16d164de178d749e6dcf7ac1b1e4202904f0e4a773c334f3fc62049670f
+          image: public.ecr.aws/boostsecurityio/boost-scanner-checkov:ee7da53@sha256:f90ba15eb81efb4bd593b56a74a3007b2eb1fa8907d877401729a51d15f912ae
           command: process
           workdir: /src
           environment:
