@@ -1,9 +1,9 @@
 version: "1.0"
 tests:
-  - name: "hounddog-test-healthcare"
+  - name: "hounddog-test-python"
     type: "source-code"
     source:
-      url: "https://github.com/hounddogai/hounddog-test-healthcare-app.git"
+      url: "https://github.com/hounddogai/hounddog-test-python.git"
       ref: "main"
   - name: "sones"
     type: "source-code"
