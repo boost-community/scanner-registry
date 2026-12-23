@@ -18,7 +18,60 @@ permissions:
 jobs:
   scan_job:
     name: Scanner Registry Action
+    if: github.event_name == 'pull_request'
     runs-on: "ubuntu-latest"
+
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@128a63446a954579617e875aaab7d2978154e969 # v2.4.0
+        with:
+          egress-policy: audit
+
+      - name: Checkout
+        uses: actions/checkout@ee0669bd1cc54295c223e0bb666b733df41de1c5 # v2.7.0
+      - name: Scan Registry
+        uses: boostsecurityio/scanner-registry-action@33cada2e6fe747ae823373fc6ffb97290be75887 # v1.5.8
+        with:
+          api_endpoint: ${{ vars.BOOST_API_ENDPOINT }}
+          api_token: ${{ secrets.BOOST_SYSTEM_API_KEY_REGISTRY }}
+
+  discover_backends:
+    name: Discover rules backends
+    if: github.event_name == 'push'
+    runs-on: "ubuntu-latest"
+    permissions:
+      actions: read
+    outputs:
+      environments: ${{ steps.list.outputs.environments }}
+
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@128a63446a954579617e875aaab7d2978154e969 # v2.4.0
+        with:
+          egress-policy: audit
+
+      - name: List rules-* Environments
+        id: list
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          environments=$(gh api --paginate "repos/$GITHUB_REPOSITORY/environments" \
+            --jq '.environments[].name | select(startswith("rules-"))' | jq -Rnc '[inputs]')
+          if [ "$environments" = "[]" ]; then
+            echo "::error::No rules-* Environment found: no backend would receive the rules"
+            exit 1
+          fi
+          echo "environments=$environments" >> "$GITHUB_OUTPUT"
+
+  publish:
+    name: Scanner Registry Action (${{ matrix.environment }})
+    needs: discover_backends
+    runs-on: "ubuntu-latest"
+    environment: ${{ matrix.environment }}
+    strategy:
+      fail-fast: false
+      matrix:
+        environment: ${{ fromJSON(needs.discover_backends.outputs.environments) }}
 
     steps:
       - name: Harden Runner
