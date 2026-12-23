@@ -52,6 +52,7 @@ jobs:
 
       - name: List rules-* Environments
         id: list
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
