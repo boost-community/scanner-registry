@@ -30,7 +30,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@ee0669bd1cc54295c223e0bb666b733df41de1c5 # v2.7.0
       - name: Scan Registry
-        uses: boostsecurityio/scanner-registry-action@33cada2e6fe747ae823373fc6ffb97290be75887 # v1.5.8
+        uses: boostsecurityio/scanner-registry-action@f58296f24ad53878568acdcaa518bd3803e8ba07 # regional-rules-endpoint-from-key-aud
         with:
           api_endpoint: ${{ vars.BOOST_API_ENDPOINT }}
           api_token: ${{ secrets.BOOST_SYSTEM_API_KEY_REGISTRY }}
@@ -83,7 +83,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@ee0669bd1cc54295c223e0bb666b733df41de1c5 # v2.7.0
       - name: Scan Registry
-        uses: boostsecurityio/scanner-registry-action@33cada2e6fe747ae823373fc6ffb97290be75887 # v1.5.8
+        uses: boostsecurityio/scanner-registry-action@f58296f24ad53878568acdcaa518bd3803e8ba07 # regional-rules-endpoint-from-key-aud
         with:
           api_endpoint: ${{ vars.BOOST_API_ENDPOINT }}
           api_token: ${{ secrets.BOOST_SYSTEM_API_KEY_REGISTRY }}
